@@ -29,7 +29,7 @@ prerequisites:
 providers:
   - name: azurerm
     url: https://registry.terraform.io/providers/hashicorp/azurerm/latest
-    version: ">= 4.0"
+    version: ">= 4.42.0"
 
 description: |-
   Terraform module to create and manage Key Vault on Azure.
