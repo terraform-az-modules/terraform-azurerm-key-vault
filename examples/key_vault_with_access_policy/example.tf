@@ -55,7 +55,7 @@ module "subnet" {
 # ------------------------------------------------------------------------------
 module "log-analytics" {
   source                      = "terraform-az-modules/log-analytics/azurerm"
-  version                     = "2.1.0"
+  version                     = "2.1.1"
   name                        = "app"
   environment                 = "test"
   location                    = module.resource_group.resource_group_location
